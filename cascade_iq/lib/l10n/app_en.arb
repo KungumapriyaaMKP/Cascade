@@ -1,0 +1,10 @@
+{
+    "appTitle": "CascadeIQ",
+    "portDisruption": "PORT DISRUPTION DETECTED",
+    "riskHigh": "HIGH",
+    "delayDispatch": "Delay Dispatch",
+    "reroute": "Reroute",
+    "dismiss": "Dismiss",
+    "entitiesAffected": "{count} entities affected",
+    "savings": "₹{amount} saved"
+}

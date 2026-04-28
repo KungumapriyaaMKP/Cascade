@@ -1,0 +1,10 @@
+{
+    "appTitle": "कैस्केड आईक्यू",
+    "portDisruption": "पोर्ट व्यवधान पाया गया",
+    "riskHigh": "उच्च जोखिम",
+    "delayDispatch": "प्रेषण में देरी",
+    "reroute": "मार्ग बदलें",
+    "dismiss": "खारिज करें",
+    "entitiesAffected": "{count} इकाइयां प्रभावित",
+    "savings": "₹{amount} की बचत"
+}
